@@ -1,6 +1,6 @@
 ## Human in the Loop
-I’m a Human in the Loop: a **programming historian** doing **data analysis**, primarily for **web archives** and **Web History**.
-- Research Librarian at the National Library of Norway (NB)
+I’m a Human in the Loop: a **programming historian** doing **data analysis**, primarily for **web archives** and **Internet History**.
+- Researcher at the National Library of Norway (NB)
 - Affiliated with NB's [Web Archive](https://www.nb.no/samlingen/nettarkivet/forskning/) and [DH-lab](https://dh.nb.no/)
 
 ### Research Interests
